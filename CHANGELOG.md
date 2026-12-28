@@ -62,7 +62,7 @@ Replaces the Oplite GT3 Superfast. 4040 / 4080 frame as in `Current.scene`.
 - Seat support sized for the original seat.
 - Separate pedal deck; the Oplite red plate is gone. Pedals directly mounted on profiles.
 
-| <img src="./Photos/mounting/New cockpit mount - Structure finished.png" alt="structure finished" width="500" height="370"/> |
+| <img src="./Photos/Mounting/New cockpit mount - Structure finished.png" alt="structure finished" width="500" height="370"/> |
 |:---:|
 
 ## Looked at and rejected
