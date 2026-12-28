@@ -42,24 +42,16 @@ If the pedal box flexes under a hard brake, add the three thin steel plates **un
 
 ## 6. Adjustments
 ### Seat
-<video id="seat" width="800" autoplay loop muted playsinline>
-  <source src="../CAD/Current/Renders_current/Seat.mp4" type="video/mp4">
-</video>
+https://github.com/user-attachments/assets/aff613cc-4b95-4bd9-9331-dc20b433ed87
 
 ### Wheel
-<video id="wheel" width="800" autoplay loop muted playsinline>
-  <source src="../CAD/Current/Renders_current/Wheel.mp4" type="video/mp4">
-</video>
+https://github.com/user-attachments/assets/23b82ee4-2c2d-46b9-8a5d-696c0e86d2f6
 
 ### Wheeldeck
-<video id="wheeldeck" width="800" autoplay loop muted playsinline>
-  <source src="../CAD/Current/Renders_current/Wheeldeck.mp4" type="video/mp4">
-</video>
+https://github.com/user-attachments/assets/0e64f9e4-7ca6-4a0c-9515-aeb20cf0dec8
 
 ### Pedals
-<video id="pedals" width="800" autoplay loop muted playsinline>
-  <source src="../CAD/Current/Renders_current/Pedals.mp4" type="video/mp4">
-</video>
+https://github.com/user-attachments/assets/8d0a6928-79d9-4474-83e6-d8862e76c4f0
 
 ## Tools I've used
 
