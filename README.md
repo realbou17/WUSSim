@@ -30,10 +30,7 @@ Highly adjustable simracing cockpit built from 40-series extrusion **under 400â‚
 3. **Mount** as described in [Docs/04-assembly.md](Docs/04-assembly.md).
 
 ## EVO version (if I started over)
-
-<video id="cockpit" width="800" autoplay loop muted playsinline>
-  <source src="CAD/From-scratch/Renders_evo/EVO.mp4" type="video/mp4">
-</video>
+https://github.com/user-attachments/assets/507f8181-72d4-48bc-ae48-1b4aa631dbb4
 
 The **EVO** model (`CAD/From-scratch/`) is how I would design the cockpit today with the same goals and roughly the same budget.
 
